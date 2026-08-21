@@ -1,0 +1,77 @@
+import {
+  AppWindow,
+  Award,
+  BookOpen,
+  Boxes,
+  Briefcase,
+  Building,
+  Building2,
+  CalendarCheck,
+  ChartColumn,
+  Clock,
+  Code2,
+  Cpu,
+  Globe,
+  GraduationCap,
+  HeartPulse,
+  Hotel,
+  Landmark,
+  LayoutDashboard,
+  Network,
+  Palette,
+  Rocket,
+  ShieldCheck,
+  ShoppingBag,
+  ShoppingCart,
+  Smartphone,
+  Sparkles,
+  Store,
+  TrendingUp,
+  Truck,
+  Users,
+  Workflow,
+  type LucideIcon,
+} from "lucide-react";
+
+/**
+ * Central lookup for icon string names referenced from data files.
+ * Falls back to Sparkles so unrecognized names never break rendering.
+ */
+export const iconMap: Record<string, LucideIcon> = {
+  Palette,
+  Code2,
+  Smartphone,
+  TrendingUp,
+  Cpu,
+  ShieldCheck,
+  Globe,
+  Building,
+  ShoppingCart,
+  AppWindow,
+  Boxes,
+  Network,
+  BookOpen,
+  CalendarCheck,
+  Users,
+  LayoutDashboard,
+  Workflow,
+  ChartColumn,
+  GraduationCap,
+  HeartPulse,
+  ShoppingBag,
+  Landmark,
+  Building2,
+  Hotel,
+  Truck,
+  Briefcase,
+  Rocket,
+  Store,
+  Award,
+  Clock,
+  Sparkles,
+};
+
+export function getIcon(name?: string): LucideIcon {
+  if (!name) return Sparkles;
+  return iconMap[name] ?? Sparkles;
+}
